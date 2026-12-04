@@ -8,6 +8,12 @@
 
 </div>
 
+> **Fork of [`OFA-Labs/one-for-all-web`](https://github.com/OFA-Labs/one-for-all-web)** — Team SIX7's entry for the Gradium × TensorTonic Voice Challenge.
+>
+> **My role (Daksh Garg):** designed the voice pipeline — Pipecat, Gradium speech and Deepgram Nova-3 for Hindi-English transcription — with LangGraph as the single orchestrator; built the Caps Lock agent extension and the 3× faster voice orb ([PR #9](https://github.com/OFA-Labs/one-for-all-web/pull/9)).
+>
+> **Highlights:** Next.js 16 + React 19 · 17 routes · 29 documented backend API contracts · 94-test Playwright suite with accessibility checks · architecture rules enforced by dependency-cruiser.
+
 ## one-for-all-web
 
 The web frontend for **ONE FOR ALL**, a voice-first assistant by OFA Labs.
